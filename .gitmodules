@@ -1,0 +1,3 @@
+[submodule "V5/point_sam_lab/vendor/Point-SAM"]
+	path = V5/point_sam_lab/vendor/Point-SAM
+	url = https://github.com/zyc00/Point-SAM.git
